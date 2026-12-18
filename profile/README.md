@@ -7,7 +7,7 @@
 ## 制作与播放
 
 - **粒子预览与时间轴**　[UnityParticleSystemPreview](https://github.com/AboutUnityParticles/UnityParticleSystemPreview) · [TimelineParticleControl](https://github.com/AboutUnityParticles/TimelineParticleControl)
-- **界面与光照探针**　[UnityUiParticles](https://github.com/AboutUnityParticles/UnityUiParticles) · [Unity-LightProbeParticleSystem](https://github.com/AboutUnityParticles/Unity-LightProbeParticleSystem)
+- **界面与光照探针**　[unity-ui-particles](https://github.com/AboutUnityParticles/unity-ui-particles) · [Unity-LightProbeParticleSystem](https://github.com/AboutUnityParticles/Unity-LightProbeParticleSystem)
 
 ## 仿真与绘制
 
